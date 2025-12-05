@@ -1,7 +1,7 @@
-c01aef2c5da8cffa5ec03495f3f04a53 *DESCRIPTION
+eafb507344e2ca570446741fb9c6142b *DESCRIPTION
 45a5e0465afb02f3589e66e70e339c5a *LICENSE.note
 1ba356fcfb6d0fe7022f1e4c7415dae9 *NAMESPACE
-c424d58aa33a6a002671ec7d6e1e6315 *NEWS.md
+0e3f746d837ea41d2235f74bc0d716a3 *NEWS.md
 6ad50096056a2b19f7473961344d7b17 *R/OI_multiplicity.R
 6aea191d7d899553a8c007056bd924ff *R/OI_utils.R
 c137737a77663aff934895fd5073212f *R/TFORGE-package.R
@@ -30,7 +30,7 @@ c37eeb6743170ee758fe33297b432498 *R/unconstrained.R
 e6769203ed4c415a67ff52de3935e311 *R/unconstrained_aGOE.R
 30cd92b70adb7f0b199ee7f67f8ce38b *R/vec.R
 c9bf1aee20bc66521b1e25121eb2700e *R/vech.R
-aed63dbef81728f336752a6715e74177 *build/partial.rdb
+b616f979a27a9066f8acaff330c22833 *build/partial.rdb
 5eadefff3679d6c2f373bea3a3f71386 *inst/CITATION
 974df9b892f2b70b0720c96223380ff0 *inst/REFERENCES.bib
 afa3372f6d2e77a6469a605810fdacd1 *man/TFORGE-package.Rd
@@ -71,7 +71,7 @@ b7089cfa10e30eb55ac2ddef616009a3 *tests/testthat/test-dup.R
 2bc9fe8df4142de44665f2e78f476492 *tests/testthat/test-makeSymmetric.R
 8f074e16b5504045589258e3b1c8db80 *tests/testthat/test-mmean.R
 43595796346cf4fbcbe6fdbd0b88d3cf *tests/testthat/test-multiplicity-refbasis.R
-419bfa17846eac601b065592f6ccd6e7 *tests/testthat/test-multiplicity.R
+de1dbf0197e63f0d23c07751e719a437 *tests/testthat/test-multiplicity.R
 0b662fcf49b427df36c76793a158f426 *tests/testthat/test-multiplicity_nonnegative.R
 b1658de81e9fd8dc924d9bd250d2d1c0 *tests/testthat/test-rsymm_t.R
 6931a76269a6b1bc1bc5ddefcf5f8094 *tests/testthat/test-ss1.R
